@@ -1,0 +1,123 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.Menu?>
+<?import javafx.scene.control.MenuBar?>
+<?import javafx.scene.control.MenuItem?>
+<?import javafx.scene.control.TableColumn?>
+<?import javafx.scene.control.TableView?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.BorderPane?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.VBox?>
+
+
+<BorderPane maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="600.0" prefWidth="800.0" xmlns="http://javafx.com/javafx/25" xmlns:fx="http://javafx.com/fxml/1">
+   <top>
+      <MenuBar BorderPane.alignment="CENTER">
+        <menus>
+          <Menu mnemonicParsing="false" text="File">
+            <items>
+              <MenuItem mnemonicParsing="false" text="Close" />
+            </items>
+          </Menu>
+          <Menu mnemonicParsing="false" text="Edit">
+            <items>
+              <MenuItem mnemonicParsing="false" text="Delete" />
+            </items>
+          </Menu>
+          <Menu mnemonicParsing="false" text="Help">
+            <items>
+              <MenuItem mnemonicParsing="false" text="About" />
+            </items>
+          </Menu>
+        </menus>
+      </MenuBar>
+   </top>
+   <left>
+      <VBox alignment="TOP_CENTER" prefHeight="200.0" prefWidth="100.0" spacing="15.0" style="-fx-background-color: d8b25a;" BorderPane.alignment="CENTER">
+         <children>
+            <Button maxHeight="1.7976931348623157E308" maxWidth="1.7976931348623157E308" mnemonicParsing="false" prefHeight="60.0" prefWidth="100.0" style="-fx-background-color: 6e1629;" text="Gasto" textFill="#904646" />
+            <Button maxWidth="1.7976931348623157E308" mnemonicParsing="false" prefHeight="60.0" prefWidth="100.0" style="-fx-background-color: 881f36;" text="Alerta" textFill="#904646" />
+            <Button maxWidth="1.7976931348623157E308" mnemonicParsing="false" prefHeight="60.0" prefWidth="100.0" text="Categoria" textFill="#904646" />
+            <Button maxWidth="1.7976931348623157E308" mnemonicParsing="false" prefHeight="60.0" prefWidth="100.0" text="Cuentas" textFill="#904646" />
+            <Button maxWidth="1.7976931348623157E308" mnemonicParsing="false" prefHeight="60.0" prefWidth="100.0" text="Notificacion" textFill="#904646" />
+            <Button maxHeight="1.7976931348623157E308" maxWidth="1.7976931348623157E308" mnemonicParsing="false" prefHeight="60.0" prefWidth="100.0" text="Diagramas" textFill="#904646" />
+            <Button mnemonicParsing="false" prefHeight="60.0" prefWidth="114.0" text="Importar" textFill="#904646" />
+         </children>
+         <opaqueInsets>
+            <Insets />
+         </opaqueInsets>
+         <padding>
+            <Insets top="30.0" />
+         </padding>
+      </VBox>
+   </left>
+   <center>
+      <VBox prefHeight="200.0" prefWidth="100.0" BorderPane.alignment="CENTER">
+         <children>
+            <VBox prefHeight="94.0" prefWidth="700.0">
+               <children>
+                  <HBox prefHeight="100.0" prefWidth="200.0" />
+                  <Label text="Filtrar por rango de fechas" />
+                  <HBox prefHeight="25.0" prefWidth="700.0">
+                     <children>
+                        <TextField prefHeight="9.0" prefWidth="149.0" promptText="DESDE: FECHA " />
+                        <TextField promptText="HASTA: FECHA" />
+                     </children>
+                  </HBox>
+                  <Label text="Filtrar por meses" />
+                  <HBox prefHeight="24.0" prefWidth="700.0">
+                     <children>
+                        <TextField />
+                     </children>
+                  </HBox>
+                  <Label text="Filtrar por categorias" />
+                  <HBox prefHeight="34.0" prefWidth="700.0">
+                     <children>
+                        <TextField prefHeight="8.0" prefWidth="149.0" />
+                     </children>
+                  </HBox>
+                  <Button alignment="CENTER" mnemonicParsing="false" prefHeight="11.0" prefWidth="304.0" text="FILTRAR" />
+                  <VBox prefHeight="59.0" prefWidth="700.0">
+                     <children>
+                        <VBox prefHeight="0.0" prefWidth="700.0" />
+                     </children>
+                  </VBox>
+               </children>
+            </VBox>
+            <TableView prefHeight="242.0" prefWidth="700.0">
+              <columns>
+                <TableColumn prefWidth="214.0" text="Fecha" />
+                <TableColumn prefWidth="175.0" text="Cuenta" />
+                  <TableColumn minWidth="0.0" prefWidth="168.0" text="Categoria" />
+                  <TableColumn minWidth="7.0" prefWidth="142.0" text="Cantidad" />
+              </columns>
+            </TableView>
+            <HBox prefHeight="29.0" prefWidth="700.0">
+               <children>
+                  <Label prefHeight="17.0" prefWidth="187.0" text="Presiona para cambiar de categoria" />
+                  <HBox prefHeight="100.0" prefWidth="200.0">
+                     <children>
+                        <VBox prefHeight="200.0" prefWidth="100.0" />
+                     </children>
+                  </HBox>
+               </children>
+            </HBox>
+            <Button mnemonicParsing="false" text="CAMBIAR_CATEGORIA" />
+            <Label prefHeight="33.0" prefWidth="705.0" text="Presiona para modificar, borrar o registrar un gasto:" />
+            <HBox prefHeight="37.0" prefWidth="700.0" spacing="10.0">
+               <children>
+                  <Button mnemonicParsing="false" text="BORRAR" />
+                  <Button mnemonicParsing="false" text="REGISTRAR" />
+                  <Button mnemonicParsing="false" text="MODIFICAR" />
+               </children>
+            </HBox>
+            <Label text="Presiona para importar un gasto nuevo" />
+            <Button mnemonicParsing="false" prefHeight="29.0" prefWidth="253.0" text="IMPORTAR" />
+         </children>
+      </VBox>
+   </center>
+</BorderPane>

@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TableColumn?>
+<?import javafx.scene.control.TableView?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.VBox?>
+
+
+<VBox maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="400.0" prefWidth="600.0" xmlns="http://javafx.com/javafx/25" xmlns:fx="http://javafx.com/fxml/1">
+   <children>
+      <HBox alignment="TOP_CENTER" prefHeight="63.0" prefWidth="600.0" spacing="15.0">
+         <children>
+            <Label />
+            <Button mnemonicParsing="false" text="CUENTA PERSONAL" />
+            <Button mnemonicParsing="false" text="CUENTA COMPARTIDA" />
+         </children>
+         <padding>
+            <Insets top="5.0" />
+         </padding>
+      </HBox>
+      <TableView prefHeight="227.0" prefWidth="600.0">
+        <columns>
+          <TableColumn prefWidth="599.0" text="CUENTAS" />
+        </columns>
+      </TableView>
+      <VBox prefHeight="117.0" prefWidth="600.0">
+         <children>
+            <Label text="Pulsa para crear cuenta compartida" />
+            <HBox prefHeight="55.0" prefWidth="600.0">
+               <children>
+                  <Button mnemonicParsing="false" prefHeight="25.0" prefWidth="79.0" text="CREAR" />
+               </children>
+               <padding>
+                  <Insets left="15.0" top="5.0" />
+               </padding>
+            </HBox>
+            <VBox prefHeight="200.0" prefWidth="100.0">
+               <children>
+                  <Label text="Pulsa para mostrar información asociada a una cuenta" />
+                  <HBox prefHeight="100.0" prefWidth="200.0">
+                     <children>
+                        <Button mnemonicParsing="false" prefHeight="25.0" prefWidth="91.0" text="GASTOS" />
+                        <Button mnemonicParsing="false" prefHeight="25.0" prefWidth="83.0" text="SALDO" />
+                        <Button mnemonicParsing="false" prefHeight="25.0" prefWidth="130.0" text="PARTICIPANTES" />
+                     </children>
+                     <padding>
+                        <Insets left="15.0" top="5.0" />
+                     </padding>
+                  </HBox>
+               </children>
+            </VBox>
+         </children>
+      </VBox>
+   </children>
+</VBox>
