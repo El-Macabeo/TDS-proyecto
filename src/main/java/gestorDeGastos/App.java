@@ -2,21 +2,19 @@ package gestorDeGastos;
 
 
 import javafx.application.Application;
+import javafx.fxml.FXMLLoader;
+import javafx.scene.Parent;
 import javafx.scene.Scene;
-import javafx.scene.layout.BorderPane;
 import javafx.stage.Stage;
 
 /**
  * JavaFX App
  */
-public class App extends Application {
-
-	private BorderPane root;
-
+public class App extends Application  {
 
 	@Override
-	public void start(Stage stage) {
-		root = new BorderPane();
+	public void start(Stage stage) throws Exception {
+        Parent root = FXMLLoader.load(getClass().getResource("/Vista1.fxml"));
 
 		Scene scene = new Scene(root, 800, 600);
 		stage.setScene(scene);

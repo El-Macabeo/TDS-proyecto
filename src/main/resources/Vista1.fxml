@@ -13,8 +13,7 @@
 <?import javafx.scene.layout.HBox?>
 <?import javafx.scene.layout.VBox?>
 
-
-<BorderPane maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="600.0" prefWidth="800.0" xmlns="http://javafx.com/javafx/25" xmlns:fx="http://javafx.com/fxml/1">
+<BorderPane fx:id="Panel1" fx:controller="gestorDeGastos.Vista1Controller" maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="600.0" prefWidth="800.0" xmlns="http://javafx.com/javafx/23" xmlns:fx="http://javafx.com/fxml/1">
    <top>
       <MenuBar BorderPane.alignment="CENTER">
         <menus>
@@ -37,15 +36,14 @@
       </MenuBar>
    </top>
    <left>
-      <VBox alignment="TOP_CENTER" prefHeight="200.0" prefWidth="100.0" spacing="15.0" style="-fx-background-color: d8b25a;" BorderPane.alignment="CENTER">
+      <VBox alignment="TOP_CENTER" prefHeight="200.0" prefWidth="100.0" spacing="15.0" style="-fx-background-color: #f50555;" BorderPane.alignment="CENTER">
          <children>
-            <Button maxHeight="1.7976931348623157E308" maxWidth="1.7976931348623157E308" mnemonicParsing="false" prefHeight="60.0" prefWidth="100.0" style="-fx-background-color: 6e1629;" text="Gasto" textFill="#904646" />
-            <Button maxWidth="1.7976931348623157E308" mnemonicParsing="false" prefHeight="60.0" prefWidth="100.0" style="-fx-background-color: 881f36;" text="Alerta" textFill="#904646" />
-            <Button maxWidth="1.7976931348623157E308" mnemonicParsing="false" prefHeight="60.0" prefWidth="100.0" text="Categoria" textFill="#904646" />
-            <Button maxWidth="1.7976931348623157E308" mnemonicParsing="false" prefHeight="60.0" prefWidth="100.0" text="Cuentas" textFill="#904646" />
-            <Button maxWidth="1.7976931348623157E308" mnemonicParsing="false" prefHeight="60.0" prefWidth="100.0" text="Notificacion" textFill="#904646" />
-            <Button maxHeight="1.7976931348623157E308" maxWidth="1.7976931348623157E308" mnemonicParsing="false" prefHeight="60.0" prefWidth="100.0" text="Diagramas" textFill="#904646" />
-            <Button mnemonicParsing="false" prefHeight="60.0" prefWidth="114.0" text="Importar" textFill="#904646" />
+            <Button onAction="#gastos" maxHeight="1.7976931348623157E308" maxWidth="1.7976931348623157E308" mnemonicParsing="false" prefHeight="60.0" prefWidth="100.0" text="Gasto" textFill="#904646" />
+            <Button onAction="#alertas" maxWidth="1.7976931348623157E308" mnemonicParsing="false" prefHeight="60.0" prefWidth="100.0" text="Alerta" textFill="#904646" />
+            <Button onAction="#categorias" maxWidth="1.7976931348623157E308" mnemonicParsing="false" prefHeight="60.0" prefWidth="100.0" text="Categoria" textFill="#904646" />
+            <Button onAction="#cuentas" maxWidth="1.7976931348623157E308" mnemonicParsing="false" prefHeight="60.0" prefWidth="100.0" text="Cuentas" textFill="#904646" />
+            <Button onAction="#notificaciones" maxWidth="1.7976931348623157E308" mnemonicParsing="false" prefHeight="60.0" prefWidth="100.0" text="Notificacion" textFill="#904646" />
+            <Button onAction="#diagramas" maxHeight="1.7976931348623157E308" maxWidth="1.7976931348623157E308" mnemonicParsing="false" prefHeight="60.0" prefWidth="100.0" text="Diagramas" textFill="#904646" />
          </children>
          <opaqueInsets>
             <Insets />
@@ -56,7 +54,7 @@
       </VBox>
    </left>
    <center>
-      <VBox prefHeight="200.0" prefWidth="100.0" BorderPane.alignment="CENTER">
+      <VBox fx:id="g" prefHeight="200.0" prefWidth="100.0" BorderPane.alignment="CENTER">
          <children>
             <VBox prefHeight="94.0" prefWidth="700.0">
                <children>
@@ -80,7 +78,7 @@
                         <TextField prefHeight="8.0" prefWidth="149.0" />
                      </children>
                   </HBox>
-                  <Button alignment="CENTER" mnemonicParsing="false" prefHeight="11.0" prefWidth="304.0" text="FILTRAR" />
+                  <Button onAction="#filtrar" alignment="CENTER" mnemonicParsing="false" prefHeight="11.0" prefWidth="304.0" text="FILTRAR" />
                   <VBox prefHeight="59.0" prefWidth="700.0">
                      <children>
                         <VBox prefHeight="0.0" prefWidth="700.0" />
@@ -106,17 +104,17 @@
                   </HBox>
                </children>
             </HBox>
-            <Button mnemonicParsing="false" text="CAMBIAR_CATEGORIA" />
+            <Button onAction="#cambiarCat" mnemonicParsing="false" text="CAMBIAR_CATEGORIA" />
             <Label prefHeight="33.0" prefWidth="705.0" text="Presiona para modificar, borrar o registrar un gasto:" />
             <HBox prefHeight="37.0" prefWidth="700.0" spacing="10.0">
                <children>
-                  <Button mnemonicParsing="false" text="BORRAR" />
-                  <Button mnemonicParsing="false" text="REGISTRAR" />
-                  <Button mnemonicParsing="false" text="MODIFICAR" />
+                  <Button onAction="#borrar" mnemonicParsing="false" text="BORRAR" />
+                  <Button onAction="#registrar" mnemonicParsing="false" text="REGISTRAR" />
+                  <Button onAction="#modificar" mnemonicParsing="false" text="MODIFICAR" />
                </children>
             </HBox>
             <Label text="Presiona para importar un gasto nuevo" />
-            <Button mnemonicParsing="false" prefHeight="29.0" prefWidth="253.0" text="IMPORTAR" />
+            <Button onAction="#importar" mnemonicParsing="false" prefHeight="29.0" prefWidth="253.0" text="IMPORTAR" />
          </children>
       </VBox>
    </center>

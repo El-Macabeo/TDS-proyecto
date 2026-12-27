@@ -9,19 +9,19 @@
 <?import javafx.scene.layout.VBox?>
 
 
-<VBox maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="400.0" prefWidth="600.0" xmlns="http://javafx.com/javafx/25" xmlns:fx="http://javafx.com/fxml/1">
+<VBox  fx:controller="gestorDeGastos.VistaCuentaController" maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="400.0" prefWidth="600.0" xmlns="http://javafx.com/javafx/23" xmlns:fx="http://javafx.com/fxml/1">
    <children>
       <HBox alignment="TOP_CENTER" prefHeight="63.0" prefWidth="600.0" spacing="15.0">
          <children>
             <Label />
-            <Button mnemonicParsing="false" text="CUENTA PERSONAL" />
-            <Button mnemonicParsing="false" text="CUENTA COMPARTIDA" />
+            <Button onAction="#cuentaP" mnemonicParsing="false" text="CUENTA PERSONAL" />
+            <Button onAction="#cuentaC" mnemonicParsing="false" text="CUENTA COMPARTIDA" />
          </children>
          <padding>
             <Insets top="5.0" />
          </padding>
       </HBox>
-      <TableView prefHeight="227.0" prefWidth="600.0">
+      <TableView fx:id="tablacuenta" prefHeight="227.0" prefWidth="600.0">
         <columns>
           <TableColumn prefWidth="599.0" text="CUENTAS" />
         </columns>
@@ -31,7 +31,7 @@
             <Label text="Pulsa para crear cuenta compartida" />
             <HBox prefHeight="55.0" prefWidth="600.0">
                <children>
-                  <Button mnemonicParsing="false" prefHeight="25.0" prefWidth="79.0" text="CREAR" />
+                  <Button onAction="#crear" mnemonicParsing="false" prefHeight="25.0" prefWidth="79.0" text="CREAR" />
                </children>
                <padding>
                   <Insets left="15.0" top="5.0" />
@@ -42,9 +42,9 @@
                   <Label text="Pulsa para mostrar información asociada a una cuenta" />
                   <HBox prefHeight="100.0" prefWidth="200.0">
                      <children>
-                        <Button mnemonicParsing="false" prefHeight="25.0" prefWidth="91.0" text="GASTOS" />
-                        <Button mnemonicParsing="false" prefHeight="25.0" prefWidth="83.0" text="SALDO" />
-                        <Button mnemonicParsing="false" prefHeight="25.0" prefWidth="130.0" text="PARTICIPANTES" />
+                        <Button onAction="#gastos" mnemonicParsing="false" prefHeight="25.0" prefWidth="91.0" text="GASTOS" />
+                        <Button onAction="#saldo" mnemonicParsing="false" prefHeight="25.0" prefWidth="83.0" text="SALDO" />
+                        <Button onAction="#participantes" mnemonicParsing="false" prefHeight="25.0" prefWidth="130.0" text="PARTICIPANTES" />
                      </children>
                      <padding>
                         <Insets left="15.0" top="5.0" />
